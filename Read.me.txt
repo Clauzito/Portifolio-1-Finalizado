@@ -1,0 +1,82 @@
+# 🚀 Portfolio 1 - Remember Project
+
+Meu primeiro projeto reunindo tudo que aprendi durante meus primeiros 50 dias estudando Front-End.
+
+Este projeto foi criado do zero utilizando HTML, CSS e JavaScript, aplicando conceitos aprendidos durante minha jornada de estudos.
+
+---
+
+## 📚 Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+
+---
+
+## 🧠 Conceitos praticados
+
+### HTML
+- HTML semântico
+- Estrutura de páginas
+- Formulários
+- Organização de conteúdo
+
+### CSS
+- Flexbox
+- CSS Grid
+- Responsividade
+- Variáveis CSS
+- Animações com Keyframes
+- Transições
+- Hover e Active states
+- Layout responsivo para diferentes telas
+
+### JavaScript
+- Variáveis
+- Operadores
+- Condicionais
+- Eventos
+- Manipulação do DOM
+- Alteração de classes
+- Interação com elementos HTML
+
+---
+
+## ⚙️ Funcionalidades
+
+✅ Alteração de cor de fundo
+
+✅ Lâmpada com botão ON/OFF
+
+✅ Calculadora de IMC
+
+✅ Calculadora simples
+
+✅ Menu responsivo para dispositivos móveis
+
+---
+
+## 📱 Responsividade
+
+O projeto foi desenvolvido pensando em diferentes tamanhos de tela:
+
+- Desktop
+- Tablets
+- Smartphones
+
+---
+
+## 🎯 Objetivo
+
+Este projeto tem como objetivo reunir e aplicar os conhecimentos adquiridos durante minhas primeiras semanas estudando desenvolvimento Front-End.
+
+Ele representa minha evolução inicial na programação e será atualizado conforme eu aprender novos conceitos.
+
+---
+
+## 👨‍💻 Autor
+
+Clauzito
+
+Estudando Front-End e construindo projetos diariamente.
